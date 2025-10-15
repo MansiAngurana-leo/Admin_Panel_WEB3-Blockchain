@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100..900&display=swap');
+*{
+  font-family: "Grenze Gotisch", serif;
+}
+.login-container {
+  font-family: "Grenze Gotisch", serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Dark background with subtle image */
+  /* background: 
+    linear-gradient(rgba(99, 97, 97, 0.85), rgba(0,0,0,0.85)),
+    url('../../assets/logo.jpg') ; */
+  background:#191414;
+  padding: 20px;
+  overflow: hidden;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.login-card {
+  /* background: rgba(34, 34, 32, 0.95); */
+   font-family: "Grenze Gotisch", serif;
+  border-radius: 20px;
+  padding: 40px;
+  width: 100%;
+  max-width: 370px;
+  border: 1px solid white;
+  /* box-shadow: 0 0 25px rgba(255, 215, 0, 0.3); */
+  backdrop-filter: blur(10px);
+  transform: translateY(50px);
+  opacity: 0;
+  animation: slideUp 0.8s ease forwards;
+}
+
+.login-header {
+  text-align: center;
+    font-family: "Grenze Gotisch", serif;
+  margin-bottom: 30px;
+  animation: fadeInUp 1.2s ease;
+}
+
+.login-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  display: block;
+  color: #FFD700;
+  text-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+}
+
+.login-header h2 {
+  color: #f0eee5 !important;
+    font-family: "Grenze Gotisch", serif;
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.login-header p {
+  color: #f5efef !important;
+  font-size: 1rem;
+  margin: 0;
+}
+
+
+.login-form .ant-form-item {
+  margin-bottom: 1.2rem;
+}
+
+.login-form .ant-input,
+.login-form .ant-input-password {
+  border: 1px solid #444;
+  color: #fff !important;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.login-form .ant-input:focus,
+.login-form .ant-input-password:focus {
+  border-color: #e7e6e0;
+  box-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+}
+
+.login-form .ant-input::placeholder {
+  color: transparent !important;
+}
+
+.login-btn {
+  height: 45px;
+  font-size: 1rem;
+    font-family: "Grenze Gotisch", serif;
+  font-weight: 600;
+  width: 100%;
+  background:linear-gradient(45deg, #5d5511, transparent)!important;
+  border: none;
+  color:white;
+  /* box-shadow: 0 0 12px rgba(255, 215, 0, 0.6); */
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-form .ant-btn:hover {
+  background: linear-gradient(45deg, #5d5511, transparent) !important;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 1);
+  border :1px solid snow !important;
+  transform: scale(1.05);
+}
+.mb-2 {
+  margin-top: 1rem;
+}
+
+
+.login-footer {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.forgot-link {
+  color: #FFD700;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.forgot-link:hover {
+  color: #ffea00;
+  text-shadow: 0 0 5px #ffea00; 
+  text-decoration: underline;
+}
+.login-button .ant-btn{
+  font-family: "Grenze Gotisch", serif;
+  background-color: linear-gradient(45deg, #5d5511, transparent) !important;
+}
+
+.login-form .ant-btn:hover {
+  background-color:#5d5511 !important;
+}
+.login-container {
+  position: relative;
+}
+
+.blurred {
+  filter: blur(3px);
+  pointer-events: none;
+  user-select: none;
+}
+.login-form .ant-input,
+.login-form .ant-input-password {
+  border: 1px solid #444;
+  color: #fff !important;
+  background: transparent;
+  transition: all 0
+}

@@ -1,0 +1,76 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #191414;
+}
+
+
+
+
+.userList {
+  font-family: "Grenze Gotisch", serif;
+  background: #0f0f0f;
+  color: #fff;
+  padding: 24px;
+  min-height: 100vh;
+}
+
+.commonCardBg {
+  background: #191414;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #333;
+}
+
+.userList_top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.customInput {
+  max-width: 500px;
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #191414;
+  color: #fff;
+}
+
+.customInput::placeholder {
+  color: #888;
+}
+
+.ant-table {
+  background: #191414;
+  border-radius: 12px;
+  border: 1px solid #333;
+}
+
+.ant-table-thead > tr > th {
+  background: #0f0f0f;
+  color: #888;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.ant-table-tbody > tr > td {
+  background: #191414;
+  color: #fff;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: #2a2a2a;
+}
+
+.ant-pagination-item-active a {
+  background: #10b981;
+  border-color: #10b981;
+  color: #fff;
+}
+
+.ant-spin-dot-item {
+  background-color: #10b981 !important;
+} */

@@ -1,0 +1,137 @@
+.coinhealth-page {
+  padding: 30px;
+  background: #000;
+  color: white;
+  min-height: calc(-80px + 100vh);
+}
+
+.coinhealth-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.coinhealth-header h1 {
+  font-size: 1.8rem;
+  color: white;
+  font-weight: 600;
+}
+
+.coinhealth-header p {
+  color: #aaa;
+  font-size: 0.95rem;
+}
+
+.coinhealth-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 10px;
+  padding: 8px 12px;
+}
+
+.coinhealth-search input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 0.9rem;
+}
+
+.coinhealth-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.coin-card {
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 14px;
+  padding: 18px;
+  transition: 0.3s ease;
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.1);
+}
+
+.coin-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(16, 185, 129, 0.3);
+}
+
+.coin-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.coin-card-header h3 {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.symbol {
+  color: #999;
+  font-size: 0.8rem;
+}
+
+.change-tag {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.change-tag.positive {
+  background: #10b9811a;
+  color: #10b981;
+}
+
+.change-tag.negative {
+  background: #ef44441a;
+  color: #ef4444;
+}
+
+.coin-stats {
+  margin-top: 14px;
+}
+
+.price {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.health {
+  margin-top: 4px;
+  color: #aaa;
+}
+
+.health span {
+  font-weight: 600;
+}
+
+.health .excellent {
+  color: #10b981;
+}
+.health .good {
+  color: #22c55e;
+}
+.health .neutral {
+  color: #facc15;
+}
+.health .poor {
+  color: #ef4444;
+}
+
+.coinhealth-loading {
+  text-align: center;
+  color: #999;
+  font-size: 1.1rem;
+  padding-top: 100px;
+}

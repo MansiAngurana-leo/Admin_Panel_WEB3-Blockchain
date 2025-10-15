@@ -1,0 +1,119 @@
+
+.ant-modal .ant-modal-content {
+  background: rgba(255, 255, 255, 0.08) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important; 
+  border-radius: 20px !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4) !important;
+  color: #fff !important;
+  padding: 24px !important;
+}
+
+.ant-modal .ant-modal-header,
+.ant-modal .ant-modal-footer {
+  background: transparent !important;
+  border: none !important;
+}
+
+.signup-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: transparent;
+}
+.signup-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  max-width: 420px;
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.signup-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.signup-form .ant-form-item {
+  margin-bottom: 1.2rem;
+}
+
+.signup-form .ant-input,
+.signup-form .ant-input-password {
+  background: rgba(255, 255, 255, 0.15) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+}
+
+.signup-form .ant-input::placeholder {
+  color: #ccc;
+  background-color: rgba(255,255,255,0.15)!important}
+
+.signup-form .ant-btn {
+  height: 45px;
+  font-size: 1rem;
+  font-weight: 500;
+  width: 100%;
+  background: linear-gradient(45deg, #5d5511,transparent);
+  border: none;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.signup-form .ant-btn:hover {
+  background: #5d5511);
+}
+
+
+.mb-2 {
+  margin-top: 1rem;
+}
+
+
+.auth-link {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.auth-link p {
+  color: #ddd;
+  font-size: 0.95rem;
+}
+
+.auth-link a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 5px;
+  transition: color 0.3s ease;
+}
+
+.auth-link a:hover {
+  color: #5a6fd8;
+  text-decoration: underline;
+}
+
+
+@media (max-width: 480px) {
+  .signup-card {
+    padding: 30px 25px;
+  }
+  
+  .signup-title {
+    font-size: 1.5rem;
+  }
+  
+  .signup-form .ant-btn {
+    height: 40px;
+  }
+}

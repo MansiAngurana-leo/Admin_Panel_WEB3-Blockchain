@@ -1,0 +1,65 @@
+/* Dashboard Wrapper */
+.dashboard-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background: #f1f5f9;
+}
+
+/* Sidebar */
+.dashboard-sidebar {
+  width: 240px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-header h2 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.sidebar-header p {
+  margin-top: 4px;
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.8);
+}
+
+.sidebar-nav {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  margin-bottom: 12px;
+  padding: 8px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.sidebar-link:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+/* Main content */
+.dashboard-main {
+  flex: 1;
+  padding: 32px;
+}
+
+.dashboard-subtitle {
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+/* Grid for cards */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
