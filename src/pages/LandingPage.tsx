@@ -275,9 +275,11 @@ const LandingPage: React.FC = () => {
           whileInView="visible"
           viewport={{ once: true, amount: 0.3 }}
         >
-          <h2>Ready to Take Control?</h2>
-          <p>Sign up today and unlock the full potential of your crypto journey.</p>
-          <button onClick={() => setIsSignupOpen(true)} className="btn-cta">Create Your Account</button>
+          <h2>Ready To Take Control?</h2>
+          <p>logIn nowand unlock the full potential of your crypto journey.</p>
+          {/* <button onClick={() => setIsSignupOpen(true)} className="btn-cta">LogIn</button> */}
+                    <button onClick={() => setIsLoginOpen(true)} className="btn-cta">Login</button>
+
         </motion.section>
       </main>
 

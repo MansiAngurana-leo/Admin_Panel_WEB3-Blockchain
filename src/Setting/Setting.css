@@ -1,0 +1,94 @@
+.settingCard {
+  background: #1c1c1c;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  height: 209px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-direction: column;
+  width: 100%;
+
+  .customBtnOuter {
+    width: 100%;
+  }
+
+  h4 {
+    color: var(--white);
+  }
+
+  p {
+    color: var(--lightText);
+  }
+}
+
+.privacyPolicyModal {
+  padding: 20px;
+
+  .btn {
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  p {
+    color: var(--lightText);
+    font-size: var(--largeParaGraph16);
+    font-weight: 500;
+  }
+
+  h4 {
+    color: var(--white);
+    font-size: var(--headingFour);
+    font-weight: 600;
+  }
+
+  small {
+    color: var(--lightText);
+  }
+
+  .ant-form-item .ant-form-item-label > label {
+    color: var(--white);
+  }
+}
+
+.AuthenticationBarCodeModal,
+.verifyAuthenticationModal,
+.AuthenticationModal {
+  text-align: center;
+
+  h4 {
+    color: var(--white);
+    margin: 24px 0 16px 0;
+    font-size: var(--headingFour);
+  }
+
+  p {
+    color: var(--lightText);
+    font-size: var(--largeParaGraph16);
+    // max-width: 387px;
+    // width: 100%;
+    margin: 0 auto;
+    font-weight: 400;
+  }
+}
+
+.verifyAuthenticationModal {
+  .customInputouter {
+    margin: 20px 0;
+  }
+}
+
+.AuthenticationBarCodeModal {
+  .qrCodeContainer {
+    margin: 20px 0;
+  }
+
+  .customInputouter {
+    margin-bottom: 20px;
+  }
+
+.error {
+  color: red !important;
+}
+}

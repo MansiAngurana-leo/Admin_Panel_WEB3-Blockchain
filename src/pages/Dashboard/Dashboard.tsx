@@ -1,7 +1,7 @@
 // src/pages/Dashboard/Dashboard.tsx
 import { useState, useEffect } from 'react';
 import {
-  TrendingUp, Search, Settings, Bell, ArrowUpRight, ArrowDownRight, Star, MessageSquare, HousePlus, User
+  TrendingUp, Search, Settings, Bell, ArrowUpRight, ArrowDownRight, Star, HousePlus, User
 } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import Logo from '../../assets/logo.jpg';
@@ -46,7 +46,7 @@ const Dashboard: React.FC = () => {
     setSelectedTimeframe(option);
     setLoading(true);
     try {
-      const { data } = await fetchDashboardData(option);
+      const { data } = await fetchDashboardData();
       if (data.success) {
         setTopAssets(data.topAssets);
         setPortfolioAssets(data.portfolioAssets);
@@ -104,10 +104,10 @@ const Dashboard: React.FC = () => {
             <span>Health Check</span>
           </div>
 
-          <NavItem icon={Search} label="Insights" />
-          <NavItem icon={User} label="Users" />
-          <NavItem icon={Star} label="Watchlist" />
-          <NavItem icon={Settings} label="Tools" />
+          <NavItem icon={Search} label="Insights"/>
+          <NavItem icon={User} label="Users"/>
+          <NavItem icon={Star} label="Watchlist"/>
+          <NavItem icon={Settings} label="Tools"/>
         </div>
       </nav>
 
@@ -233,8 +233,8 @@ const Dashboard: React.FC = () => {
                       </div>
                       <div className="col-price">{asset.price}</div>
                       <div className="col-trend">
-                        <span className={`trend-indicator ${asset.change.startsWith('+') ? 'positive' : 'negative'}`}>
-                          {asset.change.startsWith('+') ? <ArrowUpRight size={12} /> : <ArrowDownRight size={12} />}
+                        <span className={`trend-indicator ${asset.change.startsWith('-') ? 'negative' : 'positive'}`}>
+                          {asset.change.startsWith('-') ? <ArrowDownRight size={12} /> : <ArrowUpRight size={12} />}
                           {asset.change}
                         </span>
                       </div>

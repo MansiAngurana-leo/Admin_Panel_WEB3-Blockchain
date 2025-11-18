@@ -11,14 +11,7 @@ const { Title, Text } = Typography;
 export default function Login() {
   const { login, loading, error } = useAuth();
   const [formError, setFormError] = useState<string | null>(null);
-  const [showTestLoader, setShowTestLoader] = useState(false);
   const navigate = useNavigate();
-
-  // Test the loader
-  const testLoader = () => {
-    setShowTestLoader(true);
-    setTimeout(() => setShowTestLoader(false), 3000); // Hide after 3 seconds
-  };
 
   // Debug log when loading state changes
   React.useEffect(() => {
@@ -43,19 +36,12 @@ export default function Login() {
 
   return (
     <div className="login-container">
-      {(loading || showTestLoader) && <Loader />}
+      {loading && <Loader />}
       <div className="login-card">
         <div className="login-header">
           <div className="login-icon">🔗</div>
           <Title level={2}>Welcome Back</Title>
           <Text type="secondary">Sign in to your blockchain dashboard</Text>
-        </div>
-
-        {/* Test Loader Button - Remove in production */}
-        <div style={{ textAlign: 'center', marginBottom: '20px' }}>
-          <Button type="dashed" onClick={testLoader}>
-            Test Loader (3s)
-          </Button>
         </div>
 
         {formError && (
