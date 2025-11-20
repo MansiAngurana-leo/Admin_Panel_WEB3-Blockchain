@@ -17,8 +17,9 @@ import BlockchainDashboard from "./pages/BlockchainDashboard/BlockchainDashboard
 import Dashboard from "./pages/Dashboard/Dashboard";
 import LandingPage from "./pages/LandingPage";
 import MarketPage from "./pages/MarketPage/MarketPage";
-import CoinHealth from "./pages/Health/CoinHealth";
+import CoinHealth from "./pages/Health/HealthDashboard";
 import Loader from "./components/Loader/Loader";
+import HealthDashboard from "./pages/Health/HealthDashboard";
 
 const Layout: React.FC = () => {
   const location = useLocation();
@@ -57,7 +58,7 @@ const Layout: React.FC = () => {
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/blockchain" element={<BlockchainDashboard />} />
         <Route path="/market" element={<MarketPage />} />
-        <Route path="/health" element={<CoinHealth />} />
+        <Route path="/health" element={<HealthDashboard />} />
       </Routes>
     </>
   );

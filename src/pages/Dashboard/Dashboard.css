@@ -278,8 +278,10 @@
 }
 
 .gainer-card:hover {
-  border-color: wheat;
-  transform: translateY(-2px);
+  /* border-color: wheat; */
+  /* transform: translateY(-2px); */
+   transform: translateY(-5px);
+   box-shadow: 0 0 25px rgba(16, 185, 129, 0.3);
 }
 
 .card-header {

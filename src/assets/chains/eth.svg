@@ -1,0 +1,8 @@
+<svg width="32" height="32" viewBox="0 0 256 417" xmlns="http://www.w3.org/2000/svg">
+  <g fill="#627EEA">
+    <polygon fill-opacity="0.6" points="127.9 0 124.5 12.4 124.5 290.7 127.9 294 255.8 209.1"></polygon>
+    <polygon points="127.9 0 0 209.1 127.9 294 127.9 157.7"></polygon>
+    <polygon fill-opacity="0.6" points="127.9 316.9 125.9 319.3 125.9 412.5 127.9 417 255.9 232.6"></polygon>
+    <polygon points="127.9 417 127.9 316.9 0 232.6"></polygon>
+  </g>
+</svg>

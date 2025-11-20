@@ -112,7 +112,7 @@ const MarketPage = () => {
             <Avatar size={40} className="user-avatar" />
             <div>
               <div className="user-name">
-                Rene Wells <Badge count="PRO" style={{ backgroundColor: '#374151', marginLeft: 8 }} />
+               Mansi Angurana <Badge count="PRO" style={{ backgroundColor: '#374151', marginLeft: 8 }} />
               </div>
               <div className="user-handle">@leftist_crypto_gw</div>
             </div>
@@ -122,7 +122,7 @@ const MarketPage = () => {
             {/* <Badge count={6} style={{ backgroundColor: '#10B981' }}>
               <BellOutlined style={{ fontSize: 20, color: '#9CA3AF' }} />
             </Badge> */}
-            <Button type="text" icon={<SettingOutlined />} className="settings-btn">
+            <Button type="text" icon={<SettingOutlined />} className="settings-btn">  
               Settings
             </Button>
           </div>

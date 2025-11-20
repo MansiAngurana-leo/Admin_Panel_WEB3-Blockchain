@@ -6,14 +6,14 @@ import {
 import { useNavigate } from 'react-router-dom';
 import Logo from '../../assets/logo.jpg';
 import MarketPage from '../MarketPage/MarketPage';
-import CoinHealth from "../Health/CoinHealth";
+import CoinHealth from "../Health/HealthDashboard";
 import './Dashboard.css';
 import { fetchDashboardData } from '../../api/dasboardApi';
 
 const Dashboard: React.FC = () => {
   const [selectedTimeframe, setSelectedTimeframe] = useState('24H');
   const [showSettingsMenu, setShowSettingsMenu] = useState(false);
-  const [activePage, setActivePage] = useState<'home' | 'market' | 'coin'>('home');
+  const [activePage, setActivePage] = useState<'home' | 'market' | 'health'>('home');
   const [topAssets, setTopAssets] = useState<any[]>([]);
   const [portfolioAssets, setPortfolioAssets] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
@@ -99,7 +99,7 @@ const Dashboard: React.FC = () => {
             <TrendingUp size={18} />
             <span>Market</span>
           </div>
-          <div className={`nav-item ${activePage === 'coin' ? 'active' : ''}`} onClick={() => setActivePage('coin')}>
+          <div className={`nav-item ${activePage === 'health' ? 'active' : ''}`} onClick={() => setActivePage('health')}>
             <User size={18} />
             <span>Health Check</span>
           </div>
@@ -126,10 +126,12 @@ const Dashboard: React.FC = () => {
             <div className="header-right">
               <div className="user-section">
                 <div className="user-avatar">
-                  <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face" alt="User" />
+                  <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?w=200&h=200&fit=crop&crop=faces
+
+" alt="User" />
                 </div>
                 <div className="user-info">
-                  <span className="user-name">Rene Wells</span>
+                  <span className="user-name">Mansi Angurana 👋</span>
                   <span className="user-handle">@chef_crypto_ow</span>
                   <span className="pro-badge">PRO</span>
                 </div>
@@ -255,7 +257,7 @@ const Dashboard: React.FC = () => {
         {activePage === 'market' && <MarketPage />}
 
         {/* Health Check Page */}
-        {activePage === 'coin' && (
+        {activePage === 'health' && (
           <div className="dashboard-content" style={{ padding: 24, overflowY: 'auto', maxHeight: '100vh', background: "black" }}>
             <CoinHealth />
           </div>

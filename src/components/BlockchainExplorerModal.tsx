@@ -26,7 +26,7 @@ const BlockchainExplorerModal: React.FC<BlockchainExplorerModalProps> = ({
 }) => {
   const [walletAddress, setWalletAddress] = useState('');
   const [ethBalance, setEthBalance] = useState('');
-  const [walletData, setWalletData] = useState<WalletData | null>(null);
+  const [walletData, setWall4etData] = useState<WalletData | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
 
@@ -90,7 +90,7 @@ const BlockchainExplorerModal: React.FC<BlockchainExplorerModalProps> = ({
         <p className="section-description">
           Enter an Ethereum address to explore wallet balances and token holdings.
         </p>
-        
+
         <div className="input-group">
           <label htmlFor="wallet-address">Ethereum Address</label>
           <input
@@ -103,14 +103,14 @@ const BlockchainExplorerModal: React.FC<BlockchainExplorerModalProps> = ({
         </div>
 
         <div className="button-group">
-          <button 
+          <button
             onClick={handleGetEthBalance}
             disabled={loading}
             className="btn-primary"
           >
             {loading ? 'Loading...' : 'Get ETH Balance'}
           </button>
-          <button 
+          <button
             onClick={handleGetWalletData}
             disabled={loading}
             className="btn-secondary"
@@ -122,9 +122,9 @@ const BlockchainExplorerModal: React.FC<BlockchainExplorerModalProps> = ({
         {error && (
           <div className="error-message">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-              <circle cx="12" cy="12" r="10" stroke="#ef4444" strokeWidth="2"/>
-              <line x1="15" y1="9" x2="9" y2="15" stroke="#ef4444" strokeWidth="2"/>
-              <line x1="9" y1="9" x2="15" y2="15" stroke="#ef4444" strokeWidth="2"/>
+              <circle cx="12" cy="12" r="10" stroke="#ef4444" strokeWidth="2" />
+              <line x1="15" y1="9" x2="9" y2="15" stroke="#ef4444" strokeWidth="2" />
+              <line x1="9" y1="9" x2="15" y2="15" stroke="#ef4444" strokeWidth="2" />
             </svg>
             {error}
           </div>
@@ -153,7 +153,7 @@ const BlockchainExplorerModal: React.FC<BlockchainExplorerModalProps> = ({
                 </div>
               )}
             </div>
-            
+
             {walletData.tokenBalances && walletData.tokenBalances.length > 0 && (
               <div className="token-section">
                 <h5>Token Holdings ({walletData.tokenBalances.length})</h5>
